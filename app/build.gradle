@@ -1,16 +1,14 @@
-plugins {
-    id 'com.android.application'
-}
+plugins { id 'com.android.application' }
 
 android {
-    namespace 'com.example.intervaltimer'
-    compileSdk 35
+    namespace 'com.sporttimer'
+    compileSdk 34
 
     defaultConfig {
-        applicationId 'com.example.intervaltimer'
+        applicationId 'com.sporttimer'
         minSdk 23
-        targetSdk 35
-        versionCode 1
-        versionName '1.0'
+        targetSdk 34
+        versionCode 5
+        versionName '1.4'
     }
 }
